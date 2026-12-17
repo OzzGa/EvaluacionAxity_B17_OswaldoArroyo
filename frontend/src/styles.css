@@ -31,3 +31,8 @@ button.peligro { background: #fde4e2; color: #b42318; }
 .contenido .error { margin-bottom: 1rem; }
 td.acciones { display: table-cell; }
 td.acciones button { margin-right: .4rem; }
+h2 { font-size: 1.1rem; margin: 1.5rem 0 .75rem; }
+.aviso { color: #176b36; }
+.casilla { display: flex; align-items: center; gap: .5rem; }
+.casilla input { width: auto; }
+.filtro { max-width: 12rem; margin-bottom: .75rem; }
