@@ -9,13 +9,16 @@ Aplicación web para administrar clientes, vehículos, rentas y devoluciones, co
 
 | Herramienta | Versión |
 | --- | --- |
-| Java | 21 |
-| Maven | 3.6.3 o superior |
+| Sistema operativo | Windows 11 |
+| Java (Eclipse Temurin) | 21.0.13 |
+| Maven | 3.10.0 |
 | Spring Boot | 4.2.0 |
-| PostgreSQL (en Docker) | 17 |
-| Angular | 22 |
+| PostgreSQL (en Docker) | 17.12 |
+| Docker | 29.9.3 |
+| Angular | 22.3.3 (CLI 22.3.2) |
+| TypeScript | 6.0.3 |
 | Node.js | 26.13.1 (Angular 22 también admite 24.15 o superior) |
-| Docker Desktop | con Docker Compose |
+| npm | 11.20.0 |
 | Editor y control de versiones | Visual Studio Code, Git |
 
 ## Estructura
