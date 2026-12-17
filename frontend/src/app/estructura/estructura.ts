@@ -10,6 +10,8 @@ import { AutenticacionService } from '../nucleo/autenticacion.service';
       <strong>Renta de Vehículos</strong>
       <nav>
         <a routerLink="/" routerLinkActive="activo" [routerLinkActiveOptions]="{ exact: true }">Inicio</a>
+        <a routerLink="/clientes" routerLinkActive="activo">Clientes</a>
+        <a routerLink="/vehiculos" routerLinkActive="activo">Vehículos</a>
       </nav>
       <span class="usuario">{{ autenticacion.sesion()?.nombreCompleto }}</span>
       <button type="button" (click)="autenticacion.cerrarSesion()">Cerrar sesión</button>

@@ -13,7 +13,7 @@ header { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; paddi
 header nav { display: flex; gap: 1rem; flex: 1; }
 header a { color: #c9d4f5; text-decoration: none; }
 header a.activo { color: #fff; text-decoration: underline; }
-.contenido { max-width: 62rem; margin: 0 auto; padding: 1.5rem; }
+.contenido { max-width: 76rem; margin: 0 auto; padding: 1.5rem; }
 .resumen { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; margin-bottom: 1rem; }
 .resumen b { display: block; font-size: 2rem; }
 .tabla { overflow-x: auto; background: #fff; border-radius: 10px; box-shadow: 0 1px 4px #0002; }
@@ -22,3 +22,12 @@ th, td { text-align: left; padding: .7rem 1rem; border-bottom: 1px solid #e6e8ec
 .estado { padding: .15rem .6rem; border-radius: 99px; font-size: .8rem; background: #fdf0d5; }
 .estado[data-estado='DISPONIBLE'] { background: #dcf5e3; }
 .estado[data-estado='RENTADO'] { background: #dde7ff; }
+select { font: inherit; padding: .5rem; border: 1px solid #c5cad3; border-radius: 6px; background: #fff; }
+input, select { width: 100%; min-width: 0; }
+.formulario { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem; align-items: end; margin-bottom: 1rem; }
+.acciones { display: flex; gap: .4rem; }
+button.secundario { background: #e4e8f2; color: #1d2330; }
+button.peligro { background: #fde4e2; color: #b42318; }
+.contenido .error { margin-bottom: 1rem; }
+td.acciones { display: table-cell; }
+td.acciones button { margin-right: .4rem; }

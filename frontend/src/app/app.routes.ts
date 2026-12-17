@@ -1,8 +1,10 @@
 import { Routes } from '@angular/router';
 import { Estructura } from './estructura/estructura';
 import { guardiaSesion } from './nucleo/guardia-sesion';
+import { Clientes } from './paginas/clientes/clientes';
 import { Inicio } from './paginas/inicio/inicio';
 import { Login } from './paginas/login/login';
+import { Vehiculos } from './paginas/vehiculos/vehiculos';
 
 export const rutas: Routes = [
   { path: 'login', component: Login },
@@ -10,7 +12,11 @@ export const rutas: Routes = [
     path: '',
     component: Estructura,
     canActivate: [guardiaSesion],
-    children: [{ path: '', component: Inicio }],
+    children: [
+      { path: '', component: Inicio },
+      { path: 'clientes', component: Clientes },
+      { path: 'vehiculos', component: Vehiculos },
+    ],
   },
   { path: '**', redirectTo: '' },
 ];
